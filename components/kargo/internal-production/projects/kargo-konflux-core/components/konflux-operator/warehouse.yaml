@@ -14,3 +14,15 @@ spec:
         discoveryLimit: 5
         allowTagsRegexes:
           - ^[0-9a-f]{40}$
+    - image:
+        repoURL: quay.io/konflux-ci/tekton-catalog/pipeline-fbc-builder
+        imageSelectionStrategy: Digest
+        discoveryLimit: 1
+        allowTagsRegexes:
+          - ^devel$
+    - image:
+        repoURL: quay.io/konflux-ci/tekton-catalog/pipeline-docker-build-multi-platform-oci-ta
+        imageSelectionStrategy: Digest
+        discoveryLimit: 1
+        allowTagsRegexes:
+          - ^devel$
